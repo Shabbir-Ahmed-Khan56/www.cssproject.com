@@ -241,4 +241,21 @@ ul a{
         width: 90%;
     }
 }
+@media (max-width: 768px) {
+    .panel-option {
+        display: flex;
+        overflow-x: auto;
+        white-space: nowrap;
+        scrollbar-width: none; /* Firefox */
+    }
+    .panel-option::-webkit-scrollbar {
+        display: none; /* Chrome, Safari */
+    }
+    .panel-option p {
+        flex: 0 0 auto;
+        margin-right: 15px;
+    }
+}
+
+
 
